@@ -3,6 +3,7 @@ Add any extra context in description if necessary.
 
 `<type>(optional scope): description`
 
+* Good: `"feat(core): added uv integration"`
 * Good: `"fix(scope): message string"`
 * Good: `"refactor(frontend): changed javascript files to typescript"`
 * Good: `"docs(core): updated documentation for all agents"`
